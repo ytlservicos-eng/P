@@ -1,0 +1,8 @@
+{
+  "name": "Kitnet Pro 1- Método Lucrativo",
+  "description": "O mapa definitivo para construir kitnets altamente lucrativas e conquistar sua liberdade financeira com renda mensal vitalícia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
